@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @THEARTOFBAART
-- 👀 I’m interested in giving individuals front row experience in authentic retro and vintage t-shirts
-- 🌱 I’m currently learning how to help others to get what they love
-- 💞️ I’m looking to collaborate on getting individuals the most out of what they love to wear
-- 📫 How to reach me Mic baart on Tik Tok, Facebook michael mic baart 
+- 👋 Hi, I’m @1SPEC2TECH
+- 👀 I’m interested in giving individuals front row experience in AUTHENTIC retro and vintage LOYALTY 
+- 🌱 I’m currently learning how to help others to get what they CRAVE 
+- 💞️ I’m looking to collaborate on getting individuals the most out of what they TREASURE IN LIFE
+- 📫 How to reach me MICHAEL S BAART on Tik Tok, Facebook MICHAEL s BAART 
 
 <!---
 THEARTOFBAART/THEARTOFBAART is a ✨ special ✨ repository because its the art of Baart 
